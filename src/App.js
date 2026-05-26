@@ -1,25 +1,32 @@
-import logo from './logo.svg';
-import './App.css';
+// import { BrowserRouter, Routes, Route } from "react-router-dom";
+// import Login from "./components/Login";
+// import Register from "./components/Register";
+// import Dashboard from "./components/Dashboard";
+// import Policies from "./components/Policies";
+// import Claims from "./components/Claims";
+// import ProtectedRoute from "./components/ProtectedRoute";
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
-}
+// function App() {
+//   return (
+//     <BrowserRouter>
+//       <Routes>
+//         <Route path="/" element={<Login />} />
+//         <Route path="/register" element={<Register />} />
 
-export default App;
+//         <Route path="/dashboard" element={
+//           <ProtectedRoute><Dashboard /></ProtectedRoute>
+//         } />
+
+//         <Route path="/policies" element={
+//           <ProtectedRoute><Policies /></ProtectedRoute>
+//         } />
+
+//         <Route path="/claims" element={
+//           <ProtectedRoute><Claims /></ProtectedRoute>
+//         } />
+//       </Routes>
+//     </BrowserRouter>
+//   );
+// }
+
+// export default App;
